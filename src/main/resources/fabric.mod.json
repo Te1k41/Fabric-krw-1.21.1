@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "krw",
+	"version": "${version}",
+	"name": "krW",
+	"description": "This is a Kamen Rider W mod",
+	"authors": [
+		"Teikai"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/krw/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.teikai.krw.KrW"
+		],
+        "client": [
+        "net.teikai.krw.KrWClient"
+      ],
+		"fabric-datagen": [
+			"net.teikai.krw.KrWDataGenerator"
+		]
+	},
+	"mixins": [
+		"krw.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
